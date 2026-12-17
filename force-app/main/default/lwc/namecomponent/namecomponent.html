@@ -1,0 +1,15 @@
+<template>
+    <lightning-layout multiple-rows horizontal-align="spread">
+        <lightning-layout-item size="3">
+            <lightning-input placeholder="Enter first name" onchange={handlefirstname} value={fname}></lightning-input>
+        </lightning-layout-item>
+
+         <lightning-layout-item size="3">
+            <lightning-input placeholder="Enter middle name" onchange={handlemiddlename}></lightning-input>
+        </lightning-layout-item>
+
+         <lightning-layout-item size="3">
+            <lightning-input placeholder="Enter last name" onchange={handlelastname}></lightning-input>
+        </lightning-layout-item>
+    </lightning-layout>
+</template>

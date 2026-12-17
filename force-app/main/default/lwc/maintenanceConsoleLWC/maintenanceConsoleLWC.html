@@ -1,0 +1,44 @@
+<template>
+    <lightning-card title="Maintenance Contract Console">
+
+        <!-- Contract Details -->
+        <div class="slds-p-around_medium">
+
+            <h2 class="slds-text-heading_medium slds-m-bottom_small">
+                Contract Details
+            </h2>
+
+            <lightning-datatable
+                key-field="Id"
+                data={contracts}
+                columns={columns}
+                hide-checkbox-column>
+            </lightning-datatable>
+
+        </div>
+
+        <!-- Contract Expiry Chart -->
+        <div class="slds-p-around_medium">
+
+            <h2 class="slds-text-heading_medium slds-m-bottom_medium">
+                Contract Expiry Overview
+            </h2>
+
+            <template for:each={expiryBuckets} for:item="bucket">
+
+                <div key={bucket.label}
+                     class="slds-m-bottom_medium">
+
+                    <div class="slds-grid slds-grid_align-spread">
+                        <span>{bucket.label}</span>
+                        <strong>{bucket.count}</strong>
+                    </div>
+
+                </div>
+
+            </template>
+
+        </div>
+
+    </lightning-card>
+</template>

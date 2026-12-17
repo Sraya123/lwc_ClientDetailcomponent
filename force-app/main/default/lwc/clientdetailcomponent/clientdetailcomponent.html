@@ -1,0 +1,28 @@
+<template>
+    <lightning-layout multiple-rows horizontal-align="center" class='slds-m-top_xx-large'>
+        <lightning-layout-item size="8" class="slds-box">
+            <c-namecomponent onfirstnameselected={handlefirstnameselected} 
+            onmiddlenameselected={handlemiddlenameselected} 
+            onlastnameselected={handlelastnameselected}
+            fname={firstName}>
+        </c-namecomponent>
+        </lightning-layout-item>
+    </lightning-layout>
+     <lightning-layout multiple-rows horizontal-align="center" class='slds-m-top_large'>
+        <lightning-layout-item size="8" class="slds-box">
+           <c-contact_new onhandleemail={handleemailevt} onhandlephonenumber={handlephonenumberevt}></c-contact_new>
+        </lightning-layout-item>
+    </lightning-layout>
+    <lightning-layout multiple-rows horizontal-align="center" class='slds-m-top_large'>
+        <lightning-layout-item size="8" class="slds-box">
+           <lightning-input-address address-label="Current Address" city-label="Current City" 
+           province-label="Current State" postal-code-label="Current Pin" street-label="Current Street"
+           country-label="Current Country"></lightning-input-address>
+        </lightning-layout-item>
+    </lightning-layout>
+    <lightning-layout multiple-rows horizontal-align="center" class='slds-m-top_large'>
+        <lightning-layout-item>
+           <lightning-button variant="brand" label="Click Here" onclick={handleclick}></lightning-button>
+        </lightning-layout-item>
+    </lightning-layout>
+</template>

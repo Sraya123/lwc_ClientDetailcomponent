@@ -1,0 +1,23 @@
+<template>
+    <lightning-layout multiple-rows horizontal-align="center">
+        <template lwc:if={flag}>
+        <lightning-layout-item size="6" class="slds-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjj-N6ys9d3pBFsPDiY5xpQBxBwn9OLLI4sA&s"></img>
+        </lightning-layout-item>
+        </template>
+
+        <template lwc:else>
+        <lightning-layout-item size="6" class="slds-box">
+            <img src="https://wallpapers.com/images/high/salesforce-yac2b4pk3ynp5bw0.webp"></img>
+        </lightning-layout-item>
+        </template>
+
+    </lightning-layout>
+            <lightning-layout multiple-rows horizontal-align="center" class="slds-m-top_large">
+            <lightning-layout-item class="slds-box">
+                <lightning-button label="Click Here" onclick={handleclick} variant="brand"></lightning-button>
+            </lightning-layout-item>
+        </lightning-layout>
+   
+
+</template>

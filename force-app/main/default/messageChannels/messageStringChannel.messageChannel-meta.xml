@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+  
+   <isExposed>true</isExposed>
+   <description>Send a message between 2 LWC</description>
+   <lightningMessageFields>
+       <fieldName>Message</fieldName>
+       <description>message To Send</description>
+   </lightningMessageFields>
+   <masterLabel>String Msg Channel</masterLabel>
+</LightningMessageChannel>

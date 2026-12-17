@@ -1,0 +1,54 @@
+<template>
+    <!-- ROW 1: One full-width box -->
+    <lightning-layout>
+        <lightning-layout-item size="12" class="slds-box">
+            BOX1
+        </lightning-layout-item>
+    </lightning-layout>
+    <!-- ROW 2: Two equal boxes -->
+    <lightning-layout class="slds-m-top_medium">
+        <lightning-layout-item size="6" class="slds-box">
+            BOX2.1
+        </lightning-layout-item>
+        <lightning-layout-item size="6" class="slds-box">
+            BOX2.2
+        </lightning-layout-item>
+    </lightning-layout>
+    <!-- ROW 3: Three boxes: 6 + 3 + 3 -->
+    <lightning-layout class="slds-m-top_medium">
+        <lightning-layout-item size="6" class="slds-box">
+            BOX3.1
+        </lightning-layout-item>
+        <lightning-layout-item size="3" class="slds-box">
+            BOX3.2
+        </lightning-layout-item>
+        <lightning-layout-item size="3" class="slds-box">
+            BOX3.3
+        </lightning-layout-item>
+    </lightning-layout>
+    <!-- ROW 4: Four boxes -->
+    <lightning-layout class="slds-m-top_medium">
+        <lightning-layout-item size="6" class="slds-box">
+            BOX4.1
+        </lightning-layout-item>
+        <lightning-layout-item size="2" class="slds-box" >
+            BOX4.2
+        </lightning-layout-item>
+        <lightning-layout-item size="2" class="slds-box">
+            BOX4.3
+        </lightning-layout-item>
+        <lightning-layout-item size="2" class="slds-box">
+            BOX4.4
+        </lightning-layout-item>
+    </lightning-layout>
+    <!-- ROW 5: Box 4.1.1-->
+     <lightning-layout class="slds-m-top_medium" horizontal-align="end">
+        <lightning-layout-item size="6" class="slds-box">
+            <lightning-layout>
+            <lightning-layout-item size="12" class="slds-box">
+                Box4.1.1
+            </lightning-layout-item>
+            </lightning-layout>
+            </lightning-layout-item>
+        </lightning-layout>
+</template>

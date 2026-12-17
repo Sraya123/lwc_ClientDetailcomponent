@@ -1,0 +1,19 @@
+<template>
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item size="8" class="slds-box">
+            <c-name-component2 onfirstnametrigger={handlefirstnameselected} onmiddlenametrigger={handlemiddlenameselected}
+            onlastnametrigger={handlelastnameselected} fname={firstname} mname={middlename} lname={lastname}>
+        </c-name-component2>
+        </lightning-layout-item>
+    </lightning-layout>
+    <lightning-layout class="slds-m-top_small" horizontal-align="center">
+        <lightning-layout-item size="8" class="slds-box">
+            <c-contactcomponent2 onemailchangetrigger={handleemailechange}></c-contactcomponent2>
+        </lightning-layout-item>
+    </lightning-layout>
+    <lightning-layout multiple-rows horizontal-align="center" class='slds-m-top_large'>
+        <lightning-layout-item>
+           <lightning-button variant="brand" label="Click Here" onclick={handleClick}></lightning-button>
+        </lightning-layout-item>
+    </lightning-layout>
+</template>

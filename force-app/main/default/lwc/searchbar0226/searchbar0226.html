@@ -1,0 +1,19 @@
+<template>
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item size="4" class="slds-box">
+            <lightning-input label="Search" placeholder="Enter search term" onchange={handlechange}></lightning-input>
+        </lightning-layout-item>
+    </lightning-layout>
+    
+  
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item size="6">
+            <!-- <template for:each={contacts} for:item="contactRecd">
+                <li key={contactRecd.Id}> {contactRecd.FirstName} {contactRecd.LastName}</li>
+            </template> -->
+            <!-- to print the result in separate row firstname vs lastnamex -->
+            <lightning-datatable columns={columns} key-field="Id" data={contacts} hide-checkbox-column="true"></lightning-datatable>
+        </lightning-layout-item>
+    </lightning-layout> 
+   
+</template>

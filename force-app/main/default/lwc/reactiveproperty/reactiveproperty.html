@@ -1,0 +1,17 @@
+<template>
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item size="6" class="slds-box">
+            <lightning-input placeholder="Enter Name:" onchange={handlechange}></lightning-input>
+        </lightning-layout-item>
+    </lightning-layout>
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item size="6" class="slds-box">
+            <lightning-button label="Click Here" onclick={handleclick} variant="brand"></lightning-button>
+        </lightning-layout-item>
+    </lightning-layout>
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item size="6" class="slds-box">
+            {fname}
+        </lightning-layout-item>
+    </lightning-layout>
+</template>
